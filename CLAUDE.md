@@ -6,7 +6,7 @@ This studio is for planning and writing email campaigns for a small business. We
 
 - **brand/** – Facts about the business: what it sells, who its customers are, and how it sounds (tone of voice, words to use and avoid).
 - **leads/** – Lists and notes about the people or groups we want to reach.
-- **campaigns/** – Campaign plans and email drafts. The Steep Club campaigns live in `campaigns/steep-club/`.
+- **campaigns/** – One folder per campaign, with its plan and the email drafts (for example `campaigns/steep-club-launch/`).
 - **notes/** – Research, ideas and decisions that don't belong anywhere else.
 
 ## Rules
