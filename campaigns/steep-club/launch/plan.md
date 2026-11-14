@@ -1,6 +1,6 @@
 # The Steep Club Launch – Campaign Plan
 
-**Brand:** The Steep Club (voice: `brand/steep-club-voice.md`)
+**Brand:** The Steep Club (voice: `brand/voice.md`)
 **Channel:** Email only. No paid ads.
 **Dates:** Monday 7 December 2026 to Sunday 3 January 2027 (4 weeks)
 **Status:** Plan only. Nothing here gets sent or scheduled until a person checks it.

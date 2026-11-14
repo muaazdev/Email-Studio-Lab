@@ -1,5 +1,3 @@
 # The Steep Club campaigns
 
-Campaigns in this folder are for The Steep Club. Use The Steep Club brand voice below for every draft.
-
-@../../brand/steep-club-voice.md
+Campaigns in this folder are for The Steep Club. The brand voice loads from the main CLAUDE.md (`brand/voice.md`).
