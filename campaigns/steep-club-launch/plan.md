@@ -111,7 +111,7 @@ Week 0 is the setup week before launch. **All sends are drafts until a person ch
 | 3 | Mon 21 Dec | **E5: "Last post date for Christmas"** – honest reminder, plus a printable or digital gift card for late gifts | Gift buyers | Only send if the date is real. | Not started |
 | 3 | Mon 21 Dec | No email | Beginners, daily drinkers | Give inboxes a rest over Christmas. | – |
 | 4 | Mon 28 Dec | **E6: "A slow start to the new year"** – tea as a calm January habit | Everyone not yet subscribed | Gentle, no pressure. Gift buyers get a "treat yourself too" version. | Not started |
-| 4 | Sat 2 Jan | **E7: "A last note from us"** – a short, honest wrap-up | Everyone not yet subscribed | Only mention an offer ending if one really exists. Otherwise just "we're here when you're ready". | Not started |
+| 4 | Thu 31 Dec | **E7: "A last note from us"** – a short, honest wrap-up | Everyone not yet subscribed | Only mention an offer ending if one really exists. Otherwise just "we're here when you're ready". | Not started |
 | Any | Ongoing | **Welcome email** – thank you, what happens next, when box one ships | New subscribers | Sent automatically. Includes a "tell a friend" line. | Not started |
 
 **What depends on what:**
@@ -121,7 +121,7 @@ Week 0 is the setup week before launch. **All sends are drafts until a person ch
 - E3b and E5 need confirmed post office and courier dates.
 - The "stop sending once subscribed" rule must be tested before E1.
 
-**Most a person will get:** 7 sales emails (gift buyers) or 6 (other groups) over 5 weeks.
+**Most a person will get:** 8 emails (gift buyers) or 7 (other groups) over 5 weeks, counting E0.
 
 ---
 
