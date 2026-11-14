@@ -4,7 +4,7 @@
 
 ## 1. About us
 
-The Steep Club is a loose-leaf tea subscription. Each month, members get two or three small-batch teas in the post, with a short card about where each tea comes from and how to brew it. Members can pause, skip or cancel at any time.
+Kettlebird Tea is a tea shop. The Steep Club is its new monthly loose-leaf tea box, and we're launching it now. Each month, members get two or three small-batch teas in the post, with a short card about where each tea comes from and how to brew it. Members can pause, skip or cancel at any time.
 
 Our customers are adults who enjoy a good cup of tea and want to try new kinds without guessing. Many are new to loose-leaf tea. Some buy the subscription as a gift.
 
