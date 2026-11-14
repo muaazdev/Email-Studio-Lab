@@ -14,3 +14,5 @@ This studio is for planning and writing email campaigns for a small business. We
 1. **Write in plain English.** Use short sentences and everyday words. Avoid jargon.
 2. **Never send email to real people.** Only plan and draft. Don't send, schedule or forward any email, even as a test.
 3. **Ask me before deleting anything.** This includes files, folders and drafts.
+
+@brand/voice.md
