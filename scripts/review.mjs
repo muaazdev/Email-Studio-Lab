@@ -24,10 +24,32 @@ if (!existsSync(resolve(root, folder))) {
   process.exit(2);
 }
 
+// Write the folder the same way every time, so "campaigns/x/" and
+// "campaigns\x" count as the same folder as "campaigns/x".
+const folderKey = folder.replace(/\\/g, "/").replace(/\/+$/, "");
+const findingsPath = join(root, "review", "findings.json");
+
 const schema = readFileSync(join(root, "review", "findings.schema.json"), "utf8");
-const prompt =
-  `Review every email in ${folder} against brand/voice.md and .claude/rules/emails.md. ` +
+let prompt =
+  `Review every email in ${folderKey} against brand/voice.md and .claude/rules/emails.md. ` +
   `Report only real problems.`;
+
+// If the last review was of this same folder, show Claude what it found,
+// so this review doesn't repeat findings that have been fixed.
+if (existsSync(findingsPath)) {
+  try {
+    const last = JSON.parse(readFileSync(findingsPath, "utf8"));
+    if (last.folder === folderKey && Array.isArray(last.findings) && last.findings.length > 0) {
+      prompt +=
+        `\n\nThese are findings from the last review. Report only problems that are new ` +
+        `or still not fixed. Don't repeat ones that have been fixed.\n\n` +
+        JSON.stringify(last.findings, null, 2);
+      console.log(`Including ${last.findings.length} finding(s) from the last review of ${folderKey}.`);
+    }
+  } catch {
+    console.warn("Could not read the last review/findings.json, so reviewing from scratch.");
+  }
+}
 
 const result = spawnSync(
   "claude",
@@ -75,13 +97,16 @@ if (!output || !Array.isArray(output.findings)) {
 }
 
 mkdirSync(join(root, "review"), { recursive: true });
-writeFileSync(join(root, "review", "findings.json"), JSON.stringify(output, null, 2) + "\n");
+writeFileSync(
+  findingsPath,
+  JSON.stringify({ folder: folderKey, findings: output.findings }, null, 2) + "\n",
+);
 
 const count = { high: 0, medium: 0, low: 0 };
 for (const f of output.findings) count[f.severity] = (count[f.severity] ?? 0) + 1;
 
 console.log(
-  `${folder}: ${output.findings.length} finding(s) — ` +
+  `${folderKey}: ${output.findings.length} finding(s) — ` +
   `${count.high} high, ${count.medium} medium, ${count.low} low. Saved to review/findings.json.`,
 );
 

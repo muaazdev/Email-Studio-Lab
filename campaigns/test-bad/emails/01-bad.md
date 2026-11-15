@@ -5,7 +5,7 @@ Hi {{first_name}},
 
 This is your last chance to join The Steep Club before we close the doors.
 
-Our green tea is a natural detox. One cup a day cleanses your body and flushes out toxins.
+Our green tea is light and grassy, with a soft, sweet finish. Steep it for two minutes for a gentle cup.
 
 [Join The Steep Club](https://kettlebird.example/steep-club)
 

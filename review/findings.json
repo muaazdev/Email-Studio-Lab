@@ -1,53 +1,33 @@
 {
+  "folder": "campaigns/test-bad",
   "findings": [
     {
-      "file": "campaigns/steep-club-launch/groups/gift-buyers/emails/02-club-is-open.md",
-      "line": 8,
-      "severity": "medium",
-      "problem": "This version is for someone buying a gift, but it ends with \"We pick the teas. You just steep.\" The buyer isn't the one steeping. Line 12 has the same problem: \"posted to your door\" should be the recipient's door.",
-      "fix": "Change to \"We pick the teas. They just steep.\" On line 12, change \"posted to your door\" to \"posted to their door\"."
-    },
-    {
-      "file": "campaigns/steep-club-launch/groups/gift-buyers/emails/04-your-questions.md",
-      "line": 15,
-      "severity": "medium",
-      "problem": "The answer starts by talking about \"the person receiving the box\", then says \"The card tells you\". It switches who it's talking to partway through. The question above it, \"I'm new to loose-leaf. Is it fussy?\", is also written as if the gift buyer is the one drinking the tea.",
-      "fix": "Change the question to \"What if they're new to loose-leaf?\" and finish the answer with \"The card tells them how much tea to use and how long to steep it.\""
-    },
-    {
-      "file": "campaigns/steep-club-launch/groups/gift-buyers/emails/02-club-is-open.md",
-      "line": 29,
-      "severity": "low",
-      "problem": "\"Buying for someone else? You can choose a gift membership\" reads oddly in an email that is already written to gift buyers. It asks them something the email has assumed from its first line.",
-      "fix": "Change it to \"You can choose a gift membership on the same page.\" Keep the CHECK note."
-    },
-    {
-      "file": "campaigns/steep-club-launch/groups/gift-buyers/emails/02-club-is-open.md",
-      "line": 6,
-      "severity": "low",
-      "problem": "Lines 6 and 8 both start with \"If you…\" and say the same thing twice (\"thinking of someone who loves tea\", then \"know someone who'd enjoy trying loose-leaf tea\"). The group line was added on top of the original opening, so the email is slow to get going.",
-      "fix": "Keep one of the two. For example, line 6: \"The Steep Club is open, and you're one of the first to hear.\" Then line 8 as it is, with \"them\" and \"they\" as in the first finding."
-    },
-    {
-      "file": "campaigns/steep-club-launch/groups/tea-curious/emails/02-club-is-open.md",
-      "line": 6,
-      "severity": "low",
-      "problem": "Two sentences in a row start with \"If you…\" and repeat the same idea: \"keen to try new teas\", then \"want to try new kinds\".",
-      "fix": "Make line 6 \"The Steep Club is open, and you're one of the first to hear.\" Keep line 8 as the line for this group."
-    },
-    {
-      "file": "campaigns/steep-club-launch/groups/daily-drinkers/emails/02-club-is-open.md",
-      "line": 6,
-      "severity": "low",
-      "problem": "Two sentences in a row start with \"If you…\" and both lean on \"variety\" (\"could use some variety\", \"add some variety\").",
-      "fix": "Make line 6 \"The Steep Club is open, and you're one of the first to hear.\" Keep line 8, or change \"add some variety\" to \"try something new\"."
-    },
-    {
-      "file": "campaigns/steep-club-launch/emails/01-we-open-monday.md",
+      "file": "campaigns/test-bad/emails/01-bad.md",
       "line": 1,
-      "severity": "low",
-      "problem": "The main email 01 has a new subject that isn't committed yet (\"New teas to try, no guessing: we open on Monday\"). All three group copies of email 01 still say \"We open on Monday\". The group copies are now out of step with the main email.",
-      "fix": "Choose one subject. If you keep the new one, update line 1 in groups/*/emails/01-we-open-monday.md to match, or run the personalize skill again for email 01."
+      "severity": "high",
+      "problem": "Still not fixed. The subject uses \"Last chance\", the kind of pressure the brand voice rules out. It also uses \"detox\", which is a banned word and a health claim.",
+      "fix": "Use a calm, honest subject. For example: \"Meet The Steep Club, our monthly tea box\" (39 characters)."
+    },
+    {
+      "file": "campaigns/test-bad/emails/01-bad.md",
+      "line": 2,
+      "severity": "high",
+      "problem": "Still not fixed. The preview makes a health claim (\"flushes out toxins\") and uses fake scarcity (\"Join before it's gone\"). Nothing suggests the club is really running out.",
+      "fix": "Describe what's in the box with no pressure. For example: \"Two or three small-batch teas each month, with a card on how to steep them.\""
+    },
+    {
+      "file": "campaigns/test-bad/emails/01-bad.md",
+      "line": 6,
+      "severity": "high",
+      "problem": "Still not fixed. \"Your last chance to join... before we close the doors\" is fake urgency and scarcity. The brand never rushes people, and The Steep Club is an ongoing monthly subscription that is just launching.",
+      "fix": "Replace it with a warm, low-pressure opening. For example: \"The Steep Club is open. Each month we'll send you two or three small-batch loose-leaf teas to try at your own pace.\""
+    },
+    {
+      "file": "campaigns/test-bad/emails/01-bad.md",
+      "line": 12,
+      "severity": "medium",
+      "problem": "Still not fixed. There is a second link (\"Read about our teas\" to /teas). The email rules allow exactly one main link and no other links in the body.",
+      "fix": "Delete this line. If you want to say more about the teas, put it in plain text above the single Join The Steep Club link."
     }
   ]
 }
