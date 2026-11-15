@@ -7,7 +7,7 @@ A while ago, you asked us to tell you when The Steep Club was ready. It nearly i
 
 On Monday 7 December, we open the club to everyone on our waitlist. You'll hear from us first. [CHECK: Keep "You'll hear from us first" only if the waitlist really hears before anyone else. If not, delete it.]
 
-Here's the idea, in one breath. Each month, two or three small-batch, loose-leaf teas arrive in the post. Each one comes with a short card that tells you where it was grown and how to steep it, so there's no guessing.
+Here's the idea, in one breath. Each month, two or three small-batch, loose-leaf teas arrive in the post. Each one comes with a short card that tells you where it was grown and how to steep it, so your first cup is an easy one.
 
 That's all for today. We just wanted to say hello, so our next email doesn't arrive out of the blue.
 
