@@ -1,12 +1,12 @@
-Subject: Questions people have asked us
+Subject: A few plain answers
 Preview: Price, delivery, caffeine, gifts and how to cancel, all in one place.
 
 Hi {{first_name}},
 
-Since we opened the club, a few questions keep coming up. Here are the plain answers.
+Here are plain answers to the questions people often have before joining.
 
 **How much does it cost?**
-[CHECK: price] a month. [CHECK: Is postage included?]
+[CHECK: price] a month. [CHECK: Is postage included? Say so plainly either way.]
 
 **What's in each box?**
 Two or three small-batch, loose-leaf teas. Each one comes with a card about where it was grown and how to steep it.
@@ -18,15 +18,15 @@ Not really. You need a cup, hot water and something to hold the leaves, like a s
 Boxes go out around [CHECK: ship date each month]. Delivery usually takes [CHECK: number of days].
 
 **Do the teas have caffeine?**
-Some do and some don't. Every card says whether a tea has caffeine, and roughly how much.
+Real tea always has some caffeine, even decaf. If a box includes a herbal blend, that one has none. Every card says whether a tea has caffeine, and roughly how much.
 
 **Can I give it as a gift?**
-Yes. You can choose a gift membership for [CHECK: gift lengths, for example 3, 6 or 12 months] and add a short message. For delivery before Christmas, please order by [CHECK: real last order date].
+Yes. You can choose a gift membership for [CHECK: gift lengths, for example 3, 6 or 12 months] and add a short message. [CHECK: Confirm gift memberships and gift messages exist. If not, delete this question.] For delivery before Christmas, please order by [CHECK: real last order date. It must be after 17 December, or delete this sentence].
 
 **How do I pause, skip or cancel?**
-[CHECK: Say exactly how, for example "From your account page, any time."] There's no fee and no small print.
+[CHECK: Say exactly how, for example "From your account page, any time."] There's no fee and no small print. [CHECK: Confirm there's no fee of any kind.]
 
-If we haven't answered your question, just reply to this email. We read every reply.
+If we haven't answered your question, just reply to this email. We read every reply. [CHECK: Keep this only if someone will read and answer replies. If not, delete it.]
 
 [Join The Steep Club](https://kettlebird.example/steep-club)
 

@@ -34,8 +34,8 @@ The sequence doesn't get louder as it goes. Each email gives one more useful rea
 |---|---|---|---|---|---|
 | 1 | We open on Monday | Say hello and set up the launch | Thu 3 Dec | Have a look at the club | Everyone |
 | 2 | The Steep Club is open | Launch: what, price, cancelling, ship date | Mon 7 Dec | Join The Steep Club | Everyone not subscribed |
-| 3 | Meet your first box | Show the actual teas and where they're grown | Thu 10 Dec | See the first box | Everyone not subscribed |
-| 4 | Questions people have asked us | Answer common worries in one place | Thu 17 Dec | Join The Steep Club | Everyone not subscribed |
+| 3 | Meet the first box | Show the actual teas and where they're grown | Thu 10 Dec | See the first box | Everyone not subscribed |
+| 4 | A few plain answers | Answer common worries in one place | Thu 17 Dec | Join The Steep Club | Everyone not subscribed |
 
 Send times: mornings, local time **[check]**, as the plan says.
 
@@ -47,14 +47,14 @@ Use the first option as the default. The others are for testing.
 |---|---|---|---|
 | 1 | We open on Monday | A quick hello before Monday | You asked us to tell you |
 | 2 | The Steep Club is open | Your first steep starts here | The club is open, {{first_name}} |
-| 3 | Meet your first box | Where your first teas are grown | Three teas, three places **[check: only if 3 teas]** |
-| 4 | Questions people have asked us | Price, post and pausing, answered | The small print, without the small print |
+| 3 | Meet the first box | Where our first teas are grown | Three teas, three places **[check: only if 3 teas]** |
+| 4 | A few plain answers | Price, post and pausing, answered | The small print, without the small print |
 
 ## Email 2: three openings
 
 The plan asks for one version of email 2 per group. Only the second paragraph changes. The draft uses the beginner opening, which is also what untagged people get.
 
-- **Tea-curious beginners (in the draft):** If you've mostly made tea with bags and wondered what loose-leaf is like, this is an easy way to find out. We pick the teas. You just steep.
+- **Tea-curious beginners (in the draft):** If you've mostly made tea with bags and wondered what loose-leaf is like, this is a simple way to find out. We pick the teas. You just steep.
 - **Gift buyers:** If there's a tea lover on your list this year, this is a gift that keeps arriving. One gift, and a new tea in the post each month.
 - **Daily tea drinkers:** If tea is already part of your day, this is a way to try something new each month. Every tea comes from a farm or region we can name, and you stay in control.
 

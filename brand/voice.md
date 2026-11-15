@@ -42,7 +42,7 @@ Also avoid anything that sounds like hype or a hard sales pitch.
 
 - **Health or medical claims.** Never say our tea detoxes, cleanses, cures, treats or prevents anything. Never say it helps with weight loss, boosts immunity or burns fat. We can describe taste, smell, ingredients, where it comes from and how it fits into someone's day.
 - **Certifications we can't prove.** Only say "organic", "fair trade" or similar when the tea is certified, and name the certification.
-- **Caffeine promises.** Don't say a tea "will help you sleep" or "will give you energy". We can say whether a tea has caffeine, and roughly how much.
+- **Caffeine promises.** Don't say a tea "will help you sleep" or "will give you energy". We can say whether a tea has caffeine, and roughly how much. Only call a tea "caffeine-free" if it's a herbal blend. Real tea (black, green, white or oolong) always has some caffeine, even when it's decaf.
 - **Fake scarcity.** Don't say a blend is "almost gone" or "limited" unless it really is.
 
 ## 6. How we sign off

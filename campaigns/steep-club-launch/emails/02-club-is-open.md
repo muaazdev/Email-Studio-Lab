@@ -3,14 +3,16 @@ Preview: New loose-leaf teas in the post each month, with a card on how to steep
 
 Hi {{first_name}},
 
-The Steep Club is open, and you're one of the first to hear.
+The Steep Club is open, and you're one of the first to hear. [CHECK: Keep "you're one of the first to hear" only if the waitlist really hears before anyone else. If not, end the sentence after "open".]
 
-If you've mostly made tea with bags and wondered what loose-leaf is like, this is an easy way to find out. We pick the teas. You just steep.
+If you've mostly made tea with bags and wondered what loose-leaf is like, this is a simple way to find out. We pick the teas. You just steep.
 
 **What you get each month**
 
 - Two or three small-batch, loose-leaf teas, posted to your door
 - A short card for each tea, saying where it was grown and how to steep it
+
+The first box includes [CHECK: one tea from the first box and one true detail about it, for example "a black tea grown by a family farm in Assam, picked in late spring"].
 
 **What it costs**
 
@@ -18,13 +20,13 @@ If you've mostly made tea with bags and wondered what loose-leaf is like, this i
 
 **How to stop**
 
-You can pause, skip a month or cancel at any time. There's no fee and no small print. [CHECK: Say exactly how, for example "from your account page".]
+You can pause, skip or cancel at any time. There's no fee and no small print. [CHECK: Confirm there's no fee of any kind. Then say exactly how, for example "from your account page".]
 
 **When it arrives**
 
 Your first box ships on [CHECK: first ship date].
 
-Buying for someone else? You can choose a gift membership on the same page.
+Buying for someone else? You can choose a gift membership on the same page. [CHECK: Confirm the launch page offers gift memberships. If not, delete these two sentences.]
 
 [Join The Steep Club](https://kettlebird.example/steep-club)
 

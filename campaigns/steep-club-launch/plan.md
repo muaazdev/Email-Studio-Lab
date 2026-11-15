@@ -103,11 +103,11 @@ Week 0 is the setup week before launch. **All sends are drafts until a person ch
 | 0 | 30 Nov – 4 Dec | Setup: tag groups, finish sign-up page, test links, write all drafts | – | Sign-up page and gift option must be live before 7 Dec. | Not started |
 | 0 | Thu 3 Dec | **E0: "We open on Monday"** – a short hello so people expect us | Everyone | Wakes up the list. Helps emails land in the inbox, not spam. | Not started |
 | 1 | Mon 7 Dec | **E1: "The Steep Club is open"** – what it is, price, how to join | Everyone (3 versions) | Same email, opening lines change per group. | Not started |
-| 1 | Thu 10 Dec | **E2: "Meet your first box"** – the teas, where they're grown, how they taste | Everyone not yet subscribed | Needs tea names and farms **[check]**. | Not started |
+| 1 | Thu 10 Dec | **E2: "Meet the first box"** – the teas, where they're grown, how they taste | Everyone not yet subscribed | Needs tea names and farms **[check]**. | Not started |
 | 2 | Mon 14 Dec | **E3a: "Loose-leaf, without the fuss"** – a simple brewing guide | Beginners | Answers "it seems fussy". | Not started |
 | 2 | Mon 14 Dec | **E3b: "A gift for the tea lover in your life"** – gift options and post dates | Gift buyers | Must show real shipping dates **[check]**. | Not started |
 | 2 | Mon 14 Dec | **E3c: "Your cup, your pace"** – variety, quality, pause/skip/cancel | Daily drinkers | Answers "another subscription to manage". | Not started |
-| 2 | Thu 17 Dec | **E4: "Questions people have asked us"** – short FAQ | Everyone not yet subscribed | Price, delivery, cancelling, caffeine, gifting. | Not started |
+| 2 | Thu 17 Dec | **E4: "A few plain answers"** – short FAQ | Everyone not yet subscribed | Price, delivery, cancelling, caffeine, gifting. | Not started |
 | 3 | Mon 21 Dec | **E5: "Last post date for Christmas"** – honest reminder, plus a printable or digital gift card for late gifts | Gift buyers | Only send if the date is real. | Not started |
 | 3 | Mon 21 Dec | No email | Beginners, daily drinkers | Give inboxes a rest over Christmas. | – |
 | 4 | Mon 28 Dec | **E6: "A slow start to the new year"** – tea as a calm January habit | Everyone not yet subscribed | Gentle, no pressure. Gift buyers get a "treat yourself too" version. | Not started |
