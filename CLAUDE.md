@@ -12,7 +12,7 @@ This studio is for planning and writing email campaigns for a small business. We
 ## Rules
 
 1. **Write in plain English.** Use short sentences and everyday words. Avoid jargon.
-2. **Never send email to real people.** Only plan and draft. Don't send, schedule or forward any email, even as a test.
+2. **Never send email to real people.** Only plan and draft. Don't send, schedule or forward any email to real people, even as a test. The one exception is sending through Resend, which is allowed only to Resend's test addresses (ones ending in `@resend.dev`) and to my own email address. A guard will enforce this in the next step.
 3. **Ask me before deleting anything.** This includes files, folders and drafts.
 
 @brand/voice.md
