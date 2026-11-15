@@ -1,4 +1,4 @@
-Subject: We open on Monday
+Subject: New teas to try, no guessing: we open on Monday
 Preview: A short hello before The Steep Club opens to our waitlist on 7 December.
 
 Hi {{first_name}},
