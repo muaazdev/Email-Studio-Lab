@@ -3,7 +3,7 @@ Preview: A short hello before The Steep Club opens to our waitlist on 7 December
 
 Hi {{first_name}},
 
-A while ago, you asked us to tell you when The Steep Club was ready, something new to sit beside your daily cup. It nearly is.
+A while ago, you asked us to tell you when The Steep Club was ready. It nearly is, with something new to sit beside your daily cup.
 
 On Monday 7 December, we open the club to everyone on our waitlist. You'll hear from us first. [CHECK: Keep "You'll hear from us first" only if the waitlist really hears before anyone else. If not, delete it.]
 
