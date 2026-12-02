@@ -1,33 +1,47 @@
 {
-  "folder": "campaigns/test-bad",
+  "folder": "campaigns/steep-club-launch",
   "findings": [
     {
-      "file": "campaigns/test-bad/emails/01-bad.md",
-      "line": 1,
-      "severity": "high",
-      "problem": "Still not fixed. The subject uses \"Last chance\", the kind of pressure the brand voice rules out. It also uses \"detox\", which is a banned word and a health claim.",
-      "fix": "Use a calm, honest subject. For example: \"Meet The Steep Club, our monthly tea box\" (39 characters)."
-    },
-    {
-      "file": "campaigns/test-bad/emails/01-bad.md",
-      "line": 2,
-      "severity": "high",
-      "problem": "Still not fixed. The preview makes a health claim (\"flushes out toxins\") and uses fake scarcity (\"Join before it's gone\"). Nothing suggests the club is really running out.",
-      "fix": "Describe what's in the box with no pressure. For example: \"Two or three small-batch teas each month, with a card on how to steep them.\""
-    },
-    {
-      "file": "campaigns/test-bad/emails/01-bad.md",
-      "line": 6,
-      "severity": "high",
-      "problem": "Still not fixed. \"Your last chance to join... before we close the doors\" is fake urgency and scarcity. The brand never rushes people, and The Steep Club is an ongoing monthly subscription that is just launching.",
-      "fix": "Replace it with a warm, low-pressure opening. For example: \"The Steep Club is open. Each month we'll send you two or three small-batch loose-leaf teas to try at your own pace.\""
-    },
-    {
-      "file": "campaigns/test-bad/emails/01-bad.md",
-      "line": 12,
+      "file": "campaigns/steep-club-launch/groups/gift-buyers/emails/02-club-is-open.md",
+      "line": 8,
       "severity": "medium",
-      "problem": "Still not fixed. There is a second link (\"Read about our teas\" to /teas). The email rules allow exactly one main link and no other links in the body.",
-      "fix": "Delete this line. If you want to say more about the teas, put it in plain text above the single Join The Steep Club link."
+      "problem": "The email is written to someone buying for another person, but it ends with \"We pick the teas. You just steep.\" The buyer isn't the one steeping. The same mix-up shows up in \"posted to your door\" (line 12) and \"Your first box ships\" (line 27).",
+      "fix": "Change line 8 to \"We pick the teas. They just steep.\" Change line 12 to \"posted to their door\" and line 27 to \"The first box ships on ...\"."
+    },
+    {
+      "file": "campaigns/steep-club-launch/groups/gift-buyers/emails/04-your-questions.md",
+      "line": 15,
+      "severity": "low",
+      "problem": "The answer starts with \"The person receiving the box needs...\" and then says \"The card tells you how much tea to use\". It switches from them to you partway through.",
+      "fix": "Change it to \"The card tells them how much tea to use and how long to steep it.\""
+    },
+    {
+      "file": "campaigns/steep-club-launch/groups/daily-drinkers/emails/02-club-is-open.md",
+      "line": 8,
+      "severity": "low",
+      "problem": "Lines 6 and 8 both start with \"If you...\" and both say \"variety\" (\"could use some variety\" and \"add some variety\"). It reads as repetitive, not warm.",
+      "fix": "Keep line 6. Change line 8 to something like \"You drink tea every day. This is an easy way to try something new alongside your usual cup. We pick the teas. You just steep.\""
+    },
+    {
+      "file": "campaigns/steep-club-launch/groups/tea-curious/emails/02-club-is-open.md",
+      "line": 8,
+      "severity": "low",
+      "problem": "Lines 6 and 8 both start with \"If you...\" and say almost the same thing (\"keen to try new teas\" and \"want to try new kinds\"). The repeat makes the opening feel clunky.",
+      "fix": "Remove the opening clause from line 6, so it reads \"The Steep Club is open, and you're one of the first to hear.\" Keep line 8 as the personal hook."
+    },
+    {
+      "file": "campaigns/steep-club-launch/groups/gift-buyers/emails/02-club-is-open.md",
+      "line": 6,
+      "severity": "low",
+      "problem": "Lines 6 and 8 both start with \"If you...\" and say the same thing (\"thinking of someone who loves tea\" and \"know someone who'd enjoy trying loose-leaf tea\").",
+      "fix": "Remove the opening clause from line 6, so it reads \"The Steep Club is open, and you're one of the first to hear.\" Keep line 8."
+    },
+    {
+      "file": "campaigns/steep-club-launch/groups/daily-drinkers/emails/01-we-open-monday.md",
+      "line": 6,
+      "severity": "low",
+      "problem": "\"It nearly is, with something new to sit beside your daily cup\" is hard to follow. \"It\" means the club being ready, so the added clause doesn't connect.",
+      "fix": "Split it into two sentences: \"It nearly is. Think of it as something new to sit beside your daily cup.\""
     }
   ]
 }
